@@ -5418,6 +5418,39 @@ dependencies = [
 ]
 
 [[package]]
+name = "openshell-pii"
+version = "0.0.0"
+dependencies = [
+ "noyalib",
+ "regex",
+ "reqwest 0.12.28",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
+name = "openshell-pii-proxy"
+version = "0.0.0"
+dependencies = [
+ "chrono",
+ "clap",
+ "http 1.4.0",
+ "http-body-util",
+ "hyper",
+ "hyper-util",
+ "noyalib",
+ "openshell-pii",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
 name = "openshell-policy"
 version = "0.0.0"
 dependencies = [
@@ -5917,8 +5950,11 @@ dependencies = [
  "async-trait",
  "miette",
  "openshell-core",
+ "openshell-pii",
+ "openshell-supply-chain",
  "prost-types",
  "regex",
+ "semver",
  "serde",
  "serde_json",
  "tokio",
@@ -6023,6 +6059,20 @@ dependencies = [
  "tracing",
  "tracing-subscriber",
  "uuid",
+]
+
+[[package]]
+name = "openshell-supply-chain"
+version = "0.0.0"
+dependencies = [
+ "noyalib",
+ "openshell-crypto",
+ "reqwest 0.12.28",
+ "semver",
+ "serde",
+ "serde_json",
+ "tokio",
+ "tracing",
 ]
 
 [[package]]
